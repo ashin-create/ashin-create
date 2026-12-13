@@ -47,4 +47,4 @@ Improving code quality, documentation and collaborative development.📊 GitHub 
 
 ￼🤝 Connect With Me
 GitHub • LinkedIn • Email 
-Thanks for visiting my profile! I'm always interested in learning, building and connecting with the developer community.
+Thanks for visiting my profile! I'm always interested in learning, building and connecting with the developer community
